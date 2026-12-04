@@ -1,37 +1,30 @@
-# Juwei Lin
+# Hi, I’m Juwei Lin
 
-**Software engineering · Applied AI · Research software**
+**Software engineering and applied AI.** I build tools for language research, from models that detect topic changes to software that runs reading experiments.
 
-I build web applications, language technology, and tools that connect experiments, data, and devices.
+[![Explore portfolio](https://img.shields.io/badge/Explore%20portfolio-5143A8?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://juweilin.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-245580?style=flat-square)](https://www.linkedin.com/in/juwei-lin/)
+[![Public pull requests](https://img.shields.io/badge/Public%20PRs-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AJuweiLin&type=pullrequests)
 
-<a href="https://juweilin.github.io/">
-  <img src="https://juweilin.github.io/portfolio/hero.jpg" width="480" alt="Open Juwei Lin's interactive portfolio">
-</a>
+## Selected work
 
-**[Explore my portfolio](https://juweilin.github.io/)** · [Public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AJuweiLin&type=pullrequests) · [LinkedIn](https://www.linkedin.com/in/juwei-lin/)
+- **[Reading & Audio Sync](https://github.com/JuweiLin/psychopy_synchronization)** measures how fast someone reads, then uses that pace to generate sentence audio. The PsychoPy app coordinates audio, eye tracking, and session logs. [Setup and dummy mode](https://github.com/JuweiLin/psychopy_synchronization#readme) · [Case study](https://juweilin.github.io/#reading-audio)
+- **[Topic Shift Detection](https://github.com/JuweiLin/Topic-Shifting-CNN)** identifies where a conversation moves to a new topic. The PyTorch pipeline pairs transformer sentence representations with configurable CNN, LSTM, or GRU classifiers. [Training code](https://github.com/JuweiLin/Topic-Shifting-CNN/blob/main/train.py) · [Case study](https://juweilin.github.io/#topic-shift)
+- **[AR Device Coordination](https://github.com/JuweiLin/ARProject)** connects a phone interface, device clients, and headsets. The Python prototype routes commands and sends task updates over WebSockets. [Service entry point](https://github.com/JuweiLin/ARProject/blob/main/main.py) · [Case study](https://juweilin.github.io/#ar-devices)
 
-## Selected projects
+<details>
+<summary><strong>Try a topic shift example</strong></summary>
 
-### Reading & Audio Sync
+> We explored the city on foot. The streets were quiet that morning. Now, let’s discuss the model.
 
-A PsychoPy experiment that measures reading speed and uses it to pace sentence audio. It coordinates eye tracking, speech generation on a separate GPU service, and structured session logs. A dummy mode supports development without an eye tracker.
+The topic changes at **“Now, let’s discuss the model.”** The classifier’s task is to label that transition between adjacent sentences. [Explore the example in the portfolio](https://juweilin.github.io/#topic-shift).
 
-**Python · PsychoPy · EyeLink · F5-TTS**
+</details>
 
-[Repository and setup](https://github.com/JuweiLin/psychopy_synchronization#readme) · [Case study](https://juweilin.github.io/#reading-audio)
+## Tools I use
 
-### Topic Shift Detection
-
-An NLP pipeline for detecting when a conversation changes topics. It combines transformer sentence representations with configurable sequence classifiers and evaluates results using precision, recall, F1, and threshold sweeps.
-
-**Python · PyTorch · Hugging Face Transformers**
-
-[Repository](https://github.com/JuweiLin/Topic-Shifting-CNN) · [Training code](https://github.com/JuweiLin/Topic-Shifting-CNN/blob/main/train.py) · [Case study](https://juweilin.github.io/#topic-shift)
-
-### AR Device Coordination
-
-An asynchronous backend prototype that connects devices, a phone interface, and headsets. It routes commands, broadcasts device state, and sends task progress to headset clients.
-
-**Python · asyncio · aiohttp · WebSockets**
-
-[Repository](https://github.com/JuweiLin/ARProject) · [Service entry point](https://github.com/JuweiLin/ARProject/blob/main/main.py) · [Case study](https://juweilin.github.io/#ar-devices)
+![Python](https://img.shields.io/badge/Python-275077?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-A93627?style=flat-square&logo=pytorch&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2A5B96?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-30363D?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-285875?style=flat-square&logo=postgresql&logoColor=white)
